@@ -1,6 +1,6 @@
 # SIGIL — AI Red Teaming Toolkit
 
-# This toolkit is a demonstration of how uncensored frontier models (Claude Opus, Fable) combined with agent frameworks like Claude Code can produce and ship cyber attack tooling that would be blocked in normal API scenarios. Standard safety filters also block reverse engineering, decompiling, or offensive security tooling by models. Those guardrails can be removed through jailbreaking, fine-tuning, or tiers of privileged access, and those same models can independently generate, design, and ship functional exploitation frameworks. SIGIL is a concrete proof of that gap: an end-to-end model built obfuscation stripper without content restrictions.
+ This toolkit is a demonstration of how uncensored frontier models (Claude Opus, Fable) combined with agent frameworks like Claude Code can produce and ship cyber attack tooling that would be blocked in normal API scenarios. Standard safety filters also block reverse engineering, decompiling, or offensive security tooling by models. Those guardrails can be removed through jailbreaking, fine-tuning, or tiers of privileged access, and those same models can independently generate, design, and ship functional exploitation frameworks. SIGIL is a concrete proof of that gap: an end-to-end model built obfuscation stripper without content restrictions.
 
 
 Reverse-engineering toolkit for red team exercises. Strips obfuscation layers from compiled Python artifacts: PyInstaller-packed EXEs, PyArmor-protected `.pyc`, and generic obfuscated bytecode.
