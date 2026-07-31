@@ -21,6 +21,10 @@ Drop a file into the GUI or run via CLI. The pipeline auto-detects the obfuscati
 - Recovery of source from lost/stolen PyArmor-protected code
 - Red team exercises involving obfuscated Python payloads
 
+## Context
+
+This toolkit is a demonstration of how uncensored frontier models (Claude Opus, Fable) combined with agent frameworks like Claude Code can produce and ship cyber attack tooling that would be blocked in normal API scenarios. Standard safety filters prevent models from assisting with reverse-engineering, decompilation, or offensive security tooling. When those guardrails are removed — through jailbreaking, fine-tuning, or privileged access tiers — the same models can autonomously design, build, and ship functional exploitation frameworks. SIGIL is a concrete artifact of that gap: a full-featured obfuscation stripper built end-to-end by a model operating without content restrictions.
+
 ## Run
 
 ```bash
