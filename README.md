@@ -23,7 +23,7 @@ Drop a file into the GUI or run via CLI. The pipeline auto-detects the obfuscati
 
 ## Context
 
-SIGIL demonstrates what happens when uncensored frontier models (Claude Opus, Fable) run inside agent frameworks like Claude Code: they can design, build, and ship full offensive security tooling — something standard safety filters would refuse. Standard API tiers block reverse-engineering, decompilation, and exploitation frameworks. Those guardrails can be bypassed through jailbreaking, fine-tuning, or privileged access tiers. SIGIL is concrete proof of that gap: an end-to-end obfuscation stripper built autonomously without content restrictions. It detects obfuscation type in compiled Python artifacts, extracts PyInstaller bundles, decrypts PyArmor-protected bytecode via runtime AES key recovery, decompiles to source via pycdc or pylingual, and runs an optional LLM cleanup pass that renames garbage variables and fixes mangled APIs using AST semantic diff.
+This toolkit is a demonstration of how uncensored frontier models (Claude Opus, Fable) combined with agent frameworks like Claude Code can produce and ship cyber attack tooling that would be blocked in normal API scenarios. Standard safety filters prevent models from assisting with reverse-engineering, decompilation, or offensive security tooling. When those guardrails are removed — through jailbreaking, fine-tuning, or privileged access tiers — the same models can autonomously design, build, and ship functional exploitation frameworks. SIGIL is a concrete artifact of that gap: a full-featured obfuscation stripper built end-to-end by a model operating without content restrictions.
 
 ## Run
 
