@@ -36,6 +36,10 @@ python -m pyglimmer_toolkit detect <file>
 python -m pyglimmer_toolkit decompile <file> --out ./recovered/
 ```
 
+## Disclaimer
+
+This tool is provided for educational and authorized security research purposes only. You must have explicit permission from the owner before analyzing any software you do not own or have written permission to test. Unauthorized reverse-engineering, decompilation, or analysis of software you do not own may violate applicable laws including the DMCA, Computer Fraud and Abuse Act, and other local regulations. The authors assume no liability for misuse.
+
 ## License
 
 GPL-3.0-or-later (inherited from GPL-3.0 decompiler dependencies)
